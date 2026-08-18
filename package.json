@@ -1,0 +1,94 @@
+{
+  "name": "@dsh-external/dsh-imagegen",
+  "version": "0.1.0",
+  "description": "DSH image generation tool with durable chat thumbnails and signed downloads",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "image-generation",
+    "imagegen",
+    "chat-thumbnails",
+    "openai-compatible"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsh-external/dsh-imagegen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dsh-external/dsh-imagegen/issues"
+  },
+  "homepage": "https://github.com/dsh-external/dsh-imagegen#readme",
+  "files": [
+    "host.js",
+    "lib/index.js",
+    "lib/download.js",
+    "lib/client.js",
+    "lib/client.js.map",
+    "LICENSE",
+    "client.d.ts",
+    "build.mjs",
+    "index.tsx",
+    "locale-types.d.ts",
+    "test-imagegen.mjs",
+    "test-download.mjs",
+    "test-pack.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./host.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "npm run build:client",
+    "build:client": "node build.mjs",
+    "test": "node test-imagegen.mjs && node test-download.mjs",
+    "pack:smoke": "node test-pack.mjs"
+  },
+  "exports": {
+    ".": {
+      "default": "./host.js"
+    },
+    "./client": {
+      "types": "./client.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-attachment": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-client-locale": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-client-runtime": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-client-ui-attachment": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-client-ui-tool": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-tools": ">=0.1.0-rc.6",
+    "react": ">=18.2.0"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-attachment",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-tool"
+      ]
+    }
+  }
+}
