@@ -23,8 +23,8 @@
     "host.js",
     "lib/index.js",
     "lib/download.js",
-    "lib/client.js",
-    "lib/client.js.map",
+    "client.js",
+    "client.js.map",
     "LICENSE",
     "client.d.ts",
     "build.mjs",
@@ -57,7 +57,7 @@
     },
     "./client": {
       "types": "./client.d.ts",
-      "default": "./lib/client.js"
+      "default": "./client.js"
     },
     "./package.json": "./package.json"
   },

@@ -72,7 +72,7 @@ function DownloadLinks({ block, t }) {
 }
 function textOf(block) {
   if (!("kind" in block)) return "";
-  return block.content.flatMap((content) => content.type === "text" ? [content.text] : []).join("\\n");
+  return block.content.flatMap((content) => content.type === "text" ? [content.text] : []).join("\n");
 }
 function ImagegenToolView({ block, t, downloadT, loadImage }) {
   const images = imageRefsOf(block);
@@ -104,13 +104,11 @@ function installStyles() {
 }
 var en = {
   downloadImage: "Download image",
-  generating: "Generating image",
-  generatedPath: "Generated image path"
+  generating: "Generating image"
 };
 var zh = {
   downloadImage: "\u4E0B\u8F7D\u56FE\u7247",
-  generating: "\u6B63\u5728\u751F\u6210\u56FE\u7247",
-  generatedPath: "\u751F\u6210\u56FE\u7247\u8DEF\u5F84"
+  generating: "\u6B63\u5728\u751F\u6210\u56FE\u7247"
 };
 var inject = ["slots", "locale"];
 function apply(ctx) {

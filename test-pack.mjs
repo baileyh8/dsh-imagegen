@@ -15,7 +15,7 @@ try {
   assert.equal(typeof filename, 'string')
   const tarball = join(new URL('.', import.meta.url).pathname, filename)
   const listing = await exec('tar', ['-tzf', tarball], { encoding: 'utf8' })
-  for (const expected of ['package/host.js', 'package/lib/index.js', 'package/lib/download.js', 'package/lib/client.js', 'package/package.json']) {
+  for (const expected of ['package/host.js', 'package/lib/index.js', 'package/lib/download.js', 'package/client.js', 'package/package.json']) {
     assert.match(listing.stdout, new RegExp(`^${expected.replaceAll('/', '\\/')}$`, 'm'))
   }
   await rm(tarball, { force: true })
