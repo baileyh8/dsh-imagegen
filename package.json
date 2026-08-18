@@ -13,12 +13,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dsh-external/dsh-imagegen.git"
+    "url": "git+https://github.com/baileyh8/dsh-imagegen.git"
   },
   "bugs": {
-    "url": "https://github.com/dsh-external/dsh-imagegen/issues"
+    "url": "https://github.com/baileyh8/dsh-imagegen/issues"
   },
-  "homepage": "https://github.com/dsh-external/dsh-imagegen#readme",
+  "homepage": "https://github.com/baileyh8/dsh-imagegen#readme",
   "files": [
     "host.js",
     "lib/index.js",

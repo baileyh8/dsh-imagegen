@@ -2,8 +2,8 @@
 
 # @dsh-external/dsh-imagegen
 
-[![DSH plugin](https://img.shields.io/badge/DSH-plugin-5B4CF0?style=flat-square)](https://github.com/dsh-external/dsh-imagegen)
-[![Release v0.1.0](https://img.shields.io/badge/release-v0.1.0-2EA44F?style=flat-square)](https://github.com/dsh-external/dsh-imagegen/releases/tag/v0.1.0)
+[![DSH plugin](https://img.shields.io/badge/DSH-plugin-5B4CF0?style=flat-square)](https://github.com/baileyh8/dsh-imagegen)
+[![Release v0.1.0](https://img.shields.io/badge/release-v0.1.0-2EA44F?style=flat-square)](https://github.com/baileyh8/dsh-imagegen/releases/tag/v0.1.0)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0B7285?style=flat-square)](LICENSE)
 [![Node.js >=22](https://img.shields.io/badge/Node.js-%3E%3D22-339933?style=flat-square&logo=nodedotjs&logoColor=white)](package.json)
 
@@ -25,7 +25,7 @@ English summary: a DSH-native Host + Web plugin for image generation, durable ch
 从 GitHub checkout 安装到 DSH Web profile：
 
 ```bash
-git clone https://github.com/dsh-external/dsh-imagegen.git
+git clone https://github.com/baileyh8/dsh-imagegen.git
 dsh plugin --profile web add /path/to/dsh-imagegen
 ```
 
