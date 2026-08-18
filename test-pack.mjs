@@ -8,6 +8,7 @@ import { join } from 'node:path'
 const exec = promisify(execFile)
 const root = await mkdtemp(join(tmpdir(), 'dsh-imagegen-pack-'))
 try {
+  await exec('npm', ['run', 'build:client'], { cwd: new URL('.', import.meta.url), encoding: 'utf8', env: { ...process.env, ESBUILD_BINARY_PATH: process.env.ESBUILD_BINARY_PATH || undefined } })
   const { stdout } = await exec('npm', ['pack', '--json', '--ignore-scripts'], { cwd: new URL('.', import.meta.url), encoding: 'utf8' })
   const packed = JSON.parse(stdout)
   const filename = packed[0]?.filename
